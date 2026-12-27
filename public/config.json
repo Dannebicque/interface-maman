@@ -1,0 +1,14 @@
+{
+  "rooms": [
+    { "label": "Cuisine", "device": "Echo Cuisine" },
+    { "label": "Salon", "device": "Echo Salon" }
+  ],
+  "tiles": [
+    { "name": "Mix du jour", "note": "Choisi par Spotify", "color": "#ffd9a8", "uri": "spotify:playlist:A_REMPLACER_1" },
+    { "name": "Les préférées de maman", "note": "Notre liste", "color": "#c4ead0", "uri": "spotify:playlist:A_REMPLACER_2" },
+    { "name": "Chanson française", "note": "Notre liste", "color": "#bfdcff", "uri": "spotify:playlist:A_REMPLACER_3" },
+    { "name": "Musique classique", "note": "Notre liste", "color": "#d9ccff", "uri": "spotify:playlist:A_REMPLACER_4" },
+    { "name": "Pour danser", "note": "Notre liste", "color": "#ffc9d2", "uri": "spotify:playlist:A_REMPLACER_5" },
+    { "name": "Chants de Noël", "note": "Notre liste", "color": "#f3e58f", "uri": "spotify:playlist:A_REMPLACER_6" }
+  ]
+}
